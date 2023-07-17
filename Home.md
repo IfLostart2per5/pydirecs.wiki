@@ -19,7 +19,7 @@ to run, you have to use terminal/command prompt or other way to insert arguments
 
 
 to run a processor, use  
-**notes: processor insode greater than and less than can be any specific   processor, such include, for example**
+**notes: processor inside greater than and less than can be any specific   processor, such include, for example**
 
 ```sh
 #windows, cmd
